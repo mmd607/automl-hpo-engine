@@ -1,0 +1,113 @@
+{
+  "branin": {
+    "bayesopt-gp": {
+      "median": 0.00014,
+      "mean": 0.00019,
+      "q25": 9e-05,
+      "q75": 0.00018,
+      "seconds_per_run": 36.45651
+    },
+    "tpe": {
+      "median": 0.01162,
+      "mean": 0.45054,
+      "q25": 0.00555,
+      "q75": 0.0338,
+      "seconds_per_run": 0.00453
+    },
+    "bohb-lite": {
+      "median": 0.03857,
+      "mean": 0.0837,
+      "q25": 0.00653,
+      "q75": 0.07051,
+      "seconds_per_run": 0.07096
+    },
+    "hyperband": {
+      "median": 0.34682,
+      "mean": 0.40954,
+      "q25": 0.11645,
+      "q75": 0.50229,
+      "seconds_per_run": 0.00369
+    },
+    "random": {
+      "median": 0.83915,
+      "mean": 1.04436,
+      "q25": 0.53091,
+      "q75": 1.33957,
+      "seconds_per_run": 0.00013
+    }
+  },
+  "hartmann6": {
+    "bayesopt-gp": {
+      "median": 0.01327,
+      "mean": 0.06302,
+      "q25": 0.00643,
+      "q75": 0.10082,
+      "seconds_per_run": 59.27535
+    },
+    "bohb-lite": {
+      "median": 0.32436,
+      "mean": 0.30589,
+      "q25": 0.26498,
+      "q75": 0.37614,
+      "seconds_per_run": 0.08706
+    },
+    "tpe": {
+      "median": 0.52442,
+      "mean": 0.56061,
+      "q25": 0.31275,
+      "q75": 0.71709,
+      "seconds_per_run": 0.04025
+    },
+    "hyperband": {
+      "median": 1.06822,
+      "mean": 1.08566,
+      "q25": 0.98623,
+      "q75": 1.24532,
+      "seconds_per_run": 0.01836
+    },
+    "random": {
+      "median": 1.52973,
+      "mean": 1.44034,
+      "q25": 1.12926,
+      "q75": 1.7744,
+      "seconds_per_run": 0.00443
+    }
+  },
+  "gbm": {
+    "tpe": {
+      "median": 0.30637,
+      "mean": 0.31676,
+      "q25": 0.3059,
+      "q75": 0.32242,
+      "seconds_per_run": 396.14436
+    },
+    "bayesopt-gp": {
+      "median": 0.3066,
+      "mean": 0.30684,
+      "q25": 0.30553,
+      "q75": 0.30803,
+      "seconds_per_run": 444.51939
+    },
+    "hyperband": {
+      "median": 0.31317,
+      "mean": 0.31522,
+      "q25": 0.31035,
+      "q75": 0.31907,
+      "seconds_per_run": 293.49919
+    },
+    "bohb-lite": {
+      "median": 0.31463,
+      "mean": 0.32123,
+      "q25": 0.31186,
+      "q75": 0.3273,
+      "seconds_per_run": 488.56088
+    },
+    "random": {
+      "median": 0.31976,
+      "mean": 0.3211,
+      "q25": 0.31705,
+      "q75": 0.32448,
+      "seconds_per_run": 211.40163
+    }
+  }
+}
