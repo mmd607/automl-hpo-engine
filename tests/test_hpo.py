@@ -91,8 +91,9 @@ def test_optimisers_improve_on_branin(O):
 
 
 def test_bayesopt_beats_random_on_hartmann6():
-    bo = np.median([BayesOpt(hartmann6_space(), seed=s).run(hartmann6, 30).best_full() for s in range(3)])
-    rs = np.median([RandomSearch(hartmann6_space(), seed=s).run(hartmann6, 30).best_full() for s in range(3)])
+    # 40 trials x 5 seeds: with 30 x 3 the margin was small enough to flip across platforms / scipy versions.
+    bo = np.median([BayesOpt(hartmann6_space(), seed=s).run(hartmann6, 40).best_full() for s in range(5)])
+    rs = np.median([RandomSearch(hartmann6_space(), seed=s).run(hartmann6, 40).best_full() for s in range(5)])
     assert bo < rs
 
 
